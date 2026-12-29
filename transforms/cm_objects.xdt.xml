@@ -1,0 +1,1016 @@
+<?xml version="1.0" encoding="utf-8"?>
+<object_types xmlns:xdt="http://schemas.microsoft.com/XML-Document-Transform">
+    <object id="86" isUnflattenAllowed="1" rotationStep="1" defaultState="Complete" StreamingGroup="1" noRuins="1" noDecay="1" xdt:Locator="Match(id)" xdt:Transform="Replace">
+        <!--name = Floor lamp-->
+        <lockedCells>
+            <cell x="0" y="0" />
+        </lockedCells>
+        <states>
+            <state type="Working">
+                <shapes>
+                    <shape>
+                        <shapeName>art/models/3d/construction/misc/floor_lamp/floor_lamp.dts</shapeName>
+                        <offset x="0" y="0" z="0" />
+                        <rot x="0" y="0" z="1" angle="0" />
+                        <scale x="1" y="1" z="1" />
+                    </shape>
+                </shapes>
+            </state>
+            <state type="Complete">
+                <shapes>
+                    <shape>
+                        <shapeName>art/models/3d/construction/misc/floor_lamp/floor_lamp.dts</shapeName>
+                        <offset x="0" y="0" z="0" />
+                        <rot x="0" y="0" z="1" angle="0" />
+                        <scale x="1" y="1" z="1" />
+                    </shape>
+                </shapes>
+                <pointLights>
+                    <light>
+                        <prototype>bonfire_light</prototype>
+                        <offset x="0.0106749" y="-0.0264672" z="1.88772" />
+                        <radius>8</radius>
+                    </light>
+                </pointLights>
+                <particleEmitters>
+                    <emitter>
+                        <datablock>LiFEmitterNodeData</datablock>
+                        <emitter>FireEmitterLiF2Z</emitter>
+                        <offset x="0.0146705" y="0" z="1.64724" />
+                        <rot x="0" y="0" z="1" angle="0" />
+                    </emitter>
+                    <emitter>
+                        <datablock>LiFEmitterNodeData</datablock>
+                        <emitter>FireEmitterLiF2Z</emitter>
+                        <offset x="0" y="-0.102505" z="1.46343" />
+                        <rot x="0" y="0" z="1" angle="0" />
+                    </emitter>
+                    <emitter>
+                        <datablock>LiFEmitterNodeData</datablock>
+                        <emitter>FireEmitterLiF2Z</emitter>
+                        <offset x="0.0750315" y="0.0880462" z="1.47128" />
+                        <rot x="0" y="0" z="1" angle="0" />
+                    </emitter>
+                    <emitter>
+                        <datablock>LiFEmitterNodeData</datablock>
+                        <emitter>FireEmitterLiF2Z</emitter>
+                        <offset x="-0.08803" y="0" z="1.48028" />
+                        <rot x="0" y="0" z="1" angle="0" />
+                    </emitter>
+                </particleEmitters>
+                <soundEmitters>
+                    <emitter>
+                        <profile>env_fire_small</profile>
+                        <offset x="0" y="0" z="1.56727" />
+                        <rot x="0" y="0" z="1" angle="0" />
+                    </emitter>
+                </soundEmitters>
+            </state>
+            <state type="Damaged">
+                <shapes>
+                    <shape>
+                        <shapeName>art/models/3d/construction/misc/floor_lamp/floor_lamp.dts</shapeName>
+                        <offset x="0" y="0" z="0" />
+                        <rot x="0" y="0" z="1" angle="0" />
+                        <scale x="1" y="1" z="1" />
+                    </shape>
+                </shapes>
+            </state>
+            <state type="Incomplete">
+                <shapes>
+                    <shape>
+                        <shapeName>art/models/3d/construction/misc/site/site.dts</shapeName>
+                        <offset x="0" y="0" z="0" />
+                        <rot x="0" y="0" z="1" angle="0" />
+                        <scale x="1" y="1" z="1" />
+                    </shape>
+                </shapes>
+            </state>
+        </states>
+    </object>
+    <object id="1629" isUnflattenAllowed="1" rotationStep="1" defaultState="Complete" StreamingGroup="1" noRuins="1" xdt:Locator="Match(id)" xdt:Transform="Replace">
+        <!--name = Primitive_Torch-->
+        <lockedCells>
+            <cell x="0" y="0" />
+        </lockedCells>
+        <states>
+            <state type="Working">
+                <shapes>
+                    <shape>
+                        <shapeName>art/models/3d/construction/lightning/primitive_torch/primitive_torch.dts</shapeName>
+                        <offset x="0" y="0" z="0" />
+                        <rot x="0" y="0" z="1" angle="0" />
+                        <scale x="1" y="1" z="1" />
+                    </shape>
+                </shapes>
+            </state>
+            <state type="Complete">
+                <shapes>
+                    <shape>
+                        <shapeName>art/models/3d/construction/lightning/primitive_torch/primitive_torch.dts</shapeName>
+                        <offset x="0" y="0" z="0" />
+                        <rot x="0" y="0" z="1" angle="0" />
+                        <scale x="1" y="1" z="1" />
+                    </shape>
+                </shapes>
+                <pointLights>
+                    <light>
+                        <prototype>FirePointLight</prototype>
+                        <offset x="0.1" y="0.1" z="3.5" />
+                        <radius>4</radius>
+                    </light>
+                </pointLights>
+                <particleEmitters>
+                    <emitter>
+                        <rot x="0" y="0" z="1" angle="0" />
+                        <datablock>LiFEmitterNodeData</datablock>
+                        <emitter>Campfire</emitter>
+                        <offset x="0.1" y="0.1" z="3.5" />
+                        <rot x="0" y="0" z="1" angle="0" />             
+                    </emitter>
+                    <emitter>
+                        <datablock>LiFEmitterNodeData</datablock>
+                        <emitter>Campfire_smoke</emitter>
+                        <offset x="0.1" y="0.1" z="4" />
+                        <rot x="0" y="0" z="1" angle="0" />
+                    </emitter>
+                </particleEmitters>
+                <soundEmitters>
+                    <emitter>
+                        <profile>env_fire_medium</profile>
+                        <offset x="0.1" y="0.1" z="3.5" />
+                        <rot x="0" y="0" z="1" angle="0" />
+                    </emitter>
+                </soundEmitters>
+            </state>
+            <state type="Damaged">
+                <shapes>
+                    <shape>
+                        <shapeName>art/models/3d/construction/lightning/primitive_torch/primitive_torch.dts</shapeName>
+                        <offset x="0" y="0" z="0" />
+                        <rot x="0" y="0" z="1" angle="0" />
+                        <scale x="1" y="1" z="1" />
+                    </shape>
+                </shapes>
+            </state>
+            <state type="Incomplete">
+                <shapes>
+                    <shape>
+                        <shapeName>art/models/3d/construction/misc/site/site.dts</shapeName>
+                        <offset x="0" y="0" z="0" />
+                        <rot x="0" y="0" z="1" angle="0" />
+                        <scale x="1" y="1" z="1" />
+                    </shape>
+                </shapes>
+            </state>
+        </states>
+    </object>
+    <object id="1630" isUnflattenAllowed="1" rotationStep="1" defaultState="Working" StreamingGroup="1" noRuins="1" xdt:Locator="Match(id)" xdt:Transform="Replace">
+        <!--name = Elite_Torch-->
+        <lockedCells>
+            <cell x="0" y="0" />
+        </lockedCells>
+        <states>
+            <state type="Working">
+                <shapes>
+                    <shape>
+                        <shapeName>art/models/3d/construction/lightning/elite_torch/elite_torch.dts</shapeName>
+                        <offset x="0" y="0" z="0" />
+                        <rot x="0" y="0" z="1" angle="0" />
+                        <scale x="1" y="1" z="1" />
+                    </shape>
+                </shapes>
+            </state>
+            <state type="Complete">
+                <shapes>
+                    <shape>
+                        <shapeName>art/models/3d/construction/lightning/elite_torch/elite_torch.dts</shapeName>
+                        <offset x="0" y="0" z="0" />
+                        <rot x="0" y="0" z="1" angle="0" />
+                        <scale x="1" y="1" z="1" />
+                    </shape>
+                </shapes>
+                <pointLights>
+                    <light>
+                        <prototype>FirePointLight</prototype>
+                        <offset x="0.1" y="0" z="4.2" />
+                        <radius>4</radius>
+                    </light>
+                </pointLights>
+                <particleEmitters>
+                    <emitter>
+                        <rot x="0" y="0" z="1" angle="0" />
+                        <datablock>LiFEmitterNodeData</datablock>
+                        <emitter>Campfire</emitter>
+                        <offset x="0.1" y="0" z="4.2" />
+                        <rot x="0" y="0" z="1" angle="0" />             
+                    </emitter>
+                    <emitter>
+                        <datablock>LiFEmitterNodeData</datablock>
+                        <emitter>Campfire_smoke</emitter>
+                        <offset x="0.1" y="0" z="4.7" />
+                        <rot x="0" y="0" z="1" angle="0" />
+                    </emitter>
+                </particleEmitters>
+                <soundEmitters>
+                    <emitter>
+                        <profile>env_fire_medium</profile>
+                        <offset x="0.1" y="0" z="4.2" />
+                        <rot x="0" y="0" z="1" angle="0" />
+                    </emitter>
+                </soundEmitters>
+            </state>
+            <state type="Damaged">
+                <shapes>
+                    <shape>
+                        <shapeName>art/models/3d/construction/lightning/elite_torch/elite_torch.dts</shapeName>
+                        <offset x="0" y="0" z="0" />
+                        <rot x="0" y="0" z="1" angle="0" />
+                        <scale x="1" y="1" z="1" />
+                    </shape>
+                </shapes>
+            </state>
+            <state type="Incomplete">
+                <shapes>
+                    <shape>
+                        <shapeName>art/models/3d/construction/misc/site/site.dts</shapeName>
+                        <offset x="0" y="0" z="0" />
+                        <rot x="0" y="0" z="1" angle="0" />
+                        <scale x="1" y="1" z="1" />
+                    </shape>
+                </shapes>
+            </state>
+        </states>
+    </object>
+    <object id="1631" isUnflattenAllowed="1" rotationStep="1" defaultState="Complete" StreamingGroup="1" noRuins="1" xdt:Locator="Match(id)" xdt:Transform="Replace">
+        <!--name = Primitive_Brazier-->
+        <lockedCells>
+            <cell x="0" y="0" />
+        </lockedCells>
+        <states>
+            <state type="Working">
+                <shapes>
+                    <shape>
+                        <shapeName>art/models/3d/construction/lightning/primitive_brazier/primitive_brazier.dts</shapeName>
+                        <offset x="0" y="0" z="0" />
+                        <rot x="0" y="0" z="1" angle="0" />
+                        <scale x="1" y="1" z="1" />
+                    </shape>
+                </shapes>
+            </state>
+            <state type="Complete">
+                <shapes>
+                    <shape>
+                        <shapeName>art/models/3d/construction/lightning/primitive_brazier/primitive_brazier.dts</shapeName>
+                        <offset x="0" y="0" z="0" />
+                        <rot x="0" y="0" z="1" angle="0" />
+                        <scale x="1" y="1" z="1" />
+                    </shape>
+                </shapes>
+                <pointLights>
+                    <light>
+                        <prototype>FirePointLight</prototype>
+                        <offset x="0.16" y="0" z="0.33" />
+                        <radius>4</radius>
+                    </light>
+                </pointLights>
+                <particleEmitters>
+                    <emitter>
+                        <rot x="0" y="0" z="1" angle="0" />
+                        <datablock>LiFEmitterNodeData</datablock>
+                        <emitter>Campfire</emitter>
+                        <offset x="0.16" y="0" z="-0.13" />
+                        <rot x="0" y="0" z="1" angle="0" />
+                    </emitter>
+                    <emitter>
+                        <datablock>LiFEmitterNodeData</datablock>
+                        <emitter>Campfire_smoke</emitter>
+                        <offset x="0.16" y="0" z="0.83" />
+                        <rot x="0" y="0" z="1" angle="0" />
+                    </emitter>
+                </particleEmitters>
+                <soundEmitters>
+                    <emitter>
+                        <profile>env_fire_medium</profile>
+                        <offset x="0.16" y="0" z="0.33" />
+                        <rot x="0" y="0" z="1" angle="0" />
+                    </emitter>
+                </soundEmitters>
+            </state>
+            <state type="Damaged">
+                <shapes>
+                    <shape>
+                        <shapeName>art/models/3d/construction/lightning/primitive_brazier/primitive_brazier.dts</shapeName>
+                        <offset x="0" y="0" z="0" />
+                        <rot x="0" y="0" z="1" angle="0" />
+                        <scale x="1" y="1" z="1" />
+                    </shape>
+                </shapes>
+            </state>
+            <state type="Incomplete">
+                <shapes>
+                    <shape>
+                        <shapeName>art/models/3d/construction/misc/site/site.dts</shapeName>
+                        <offset x="0" y="0" z="0" />
+                        <rot x="0" y="0" z="1" angle="0" />
+                        <scale x="1" y="1" z="1" />
+                    </shape>
+                </shapes>
+            </state>
+        </states>
+    </object>
+    <object id="1632" isUnflattenAllowed="1" rotationStep="1" defaultState="Complete" StreamingGroup="1" noRuins="1" xdt:Locator="Match(id)" xdt:Transform="Replace">
+        <!--name = Middle_Brazier-->
+        <lockedCells>
+            <cell x="0" y="0" />
+        </lockedCells>
+        <states>
+            <state type="Working">
+                <shapes>
+                    <shape>
+                        <shapeName>art/models/3d/construction/lightning/middle_brazier/middle_brazier.dts</shapeName>
+                        <offset x="0" y="0" z="0" />
+                        <rot x="0" y="0" z="1" angle="0" />
+                        <scale x="1" y="1" z="1" />
+                    </shape>
+                </shapes>
+            </state>
+            <state type="Complete">
+                <shapes>
+                    <shape>
+                        <shapeName>art/models/3d/construction/lightning/middle_brazier/middle_brazier.dts</shapeName>
+                        <offset x="0" y="0" z="0" />
+                        <rot x="0" y="0" z="1" angle="0" />
+                        <scale x="1" y="1" z="1" />
+                    </shape>
+                </shapes>
+                <pointLights>
+                    <light>
+                        <prototype>FirePointLight</prototype>
+                        <offset x="0.16" y="0" z="0.33" />
+                        <radius>4</radius>
+                    </light>
+                </pointLights>
+                <particleEmitters>
+                    <emitter>
+                        <rot x="0" y="0" z="1" angle="0" />
+                        <datablock>LiFEmitterNodeData</datablock>
+                        <emitter>Campfire</emitter>
+                        <offset x="0.16" y="0" z="0.33" />
+                        <rot x="0" y="0" z="1" angle="0" />             
+                    </emitter>
+                    <emitter>
+                        <datablock>LiFEmitterNodeData</datablock>
+                        <emitter>Campfire_smoke</emitter>
+                        <offset x="0.16" y="0" z="1.33" />
+                        <rot x="0" y="0" z="1" angle="0" />
+                    </emitter>
+                </particleEmitters>
+                <soundEmitters>
+                    <emitter>
+                        <profile>env_fire_medium</profile>
+                        <offset x="0.16" y="0" z="0.33" />
+                        <rot x="0" y="0" z="1" angle="0" />
+                    </emitter>
+                </soundEmitters>
+            </state>
+            <state type="Damaged">
+                <shapes>
+                    <shape>
+                        <shapeName>art/models/3d/construction/lightning/middle_brazier/middle_brazier.dts</shapeName>
+                        <offset x="0" y="0" z="0" />
+                        <rot x="0" y="0" z="1" angle="0" />
+                        <scale x="1" y="1" z="1" />
+                    </shape>
+                </shapes>
+            </state>
+            <state type="Incomplete">
+                <shapes>
+                    <shape>
+                        <shapeName>art/models/3d/construction/misc/site/site.dts</shapeName>
+                        <offset x="0" y="0" z="0" />
+                        <rot x="0" y="0" z="1" angle="0" />
+                        <scale x="1" y="1" z="1" />
+                    </shape>
+                </shapes>
+            </state>
+        </states>
+    </object>
+    <object id="1633" isUnflattenAllowed="1" rotationStep="1" defaultState="Complete" StreamingGroup="1" noRuins="1" xdt:Locator="Match(id)" xdt:Transform="Replace">
+        <!--name = Elite_Brazier-->
+        <lockedCells>
+            <cell x="0" y="0" />
+        </lockedCells>
+        <states>
+            <state type="Working">
+                <shapes>
+                    <shape>
+                        <shapeName>art/models/3d/construction/lightning/elite_brazier/elite_brazier.dts</shapeName>
+                        <offset x="0" y="0" z="0" />
+                        <rot x="0" y="0" z="1" angle="0" />
+                        <scale x="1" y="1" z="1" />
+                    </shape>
+                </shapes>          
+            </state>
+            <state type="Complete">
+                <shapes>
+                    <shape>
+                        <shapeName>art/models/3d/construction/lightning/elite_brazier/elite_brazier.dts</shapeName>
+                        <offset x="0" y="0" z="0" />
+                        <rot x="0" y="0" z="1" angle="0" />
+                        <scale x="1" y="1" z="1" />
+                    </shape>
+                </shapes>
+                     <pointLights>
+                    <light>
+                        <prototype>Forge_Light</prototype>
+                        <offset x="0" y="0" z="1.2" />
+                        <radius>6</radius>
+                    </light>
+                    <light>
+                        <prototype>bonfire_Light</prototype>
+                        <offset x="0" y="0" z="1.2" />
+                        <radius>35</radius>
+                    </light>
+                </pointLights>
+                   <particleEmitters>
+                    <emitter>
+                        <datablock>LiFEmitterNodeData</datablock>
+                        <emitter>Watchfire</emitter>
+                        <offset x="0" y="0" z="1.2" />
+                        <rot x="0" y="0" z="1" angle="0" />
+                    </emitter>
+                    <emitter>
+                        <datablock>LiFEmitterNodeData</datablock>
+                        <emitter>conflagration_smoke_medium</emitter>
+                        <offset x="0" y="0" z="1.2" />
+                        <rot x="0" y="0" z="1" angle="0" />
+                    </emitter>
+                    <emitter>
+                        <datablock>LiFEmitterNodeData</datablock>
+                        <emitter>Watchfire_sparks</emitter>
+                        <offset x="0" y="0" z="1.2" />
+                        <rot x="0" y="0" z="1" angle="0" />
+                    </emitter>
+                </particleEmitters>
+                <soundEmitters>
+                    <emitter>
+                        <profile>env_fire_oven</profile>
+                        <offset x="0" y="0" z="1.2" />
+                        <rot x="0" y="0" z="1" angle="0" />
+                    </emitter>
+                </soundEmitters>
+            </state>
+            <state type="Damaged">
+                <shapes>
+                    <shape>
+                        <shapeName>art/models/3d/construction/lightning/elite_brazier/elite_brazier.dts</shapeName>
+                        <offset x="0" y="0" z="0" />
+                        <rot x="0" y="0" z="1" angle="0" />
+                        <scale x="1" y="1" z="1" />
+                    </shape>
+                </shapes>
+            </state>
+            <state type="Incomplete">
+                <shapes>
+                    <shape>
+                        <shapeName>art/models/3d/construction/misc/site/site.dts</shapeName>
+                        <offset x="0" y="0" z="0" />
+                        <rot x="0" y="0" z="1" angle="0" />
+                        <scale x="1" y="1" z="1" />
+                    </shape>
+                </shapes>
+            </state>
+        </states>
+    </object>
+    <object id="1657" isUnflattenAllowed="1" rotationStep="1" defaultState="Complete" StreamingGroup="1" noRuins="1" xdt:Locator="Match(id)" xdt:Transform="Replace">
+        <!--name = Primitive_Torch-->
+        <lockedCells>
+            <cell x="0" y="0" />
+        </lockedCells>
+        <states>
+            <state type="Working">
+                <shapes>
+                    <shape>
+                        <shapeName>art/models/3d/construction/lightning/primitive_torch/primitive_torch.dts</shapeName>
+                        <offset x="0" y="0" z="0" />
+                        <rot x="0" y="0" z="1" angle="0" />
+                        <scale x="1" y="1" z="1" />
+                    </shape>
+                </shapes>
+            </state>
+            <state type="Complete">
+                <shapes>
+                    <shape>
+                        <shapeName>art/models/3d/construction/lightning/primitive_torch/primitive_torch.dts</shapeName>
+                        <offset x="0" y="0" z="0" />
+                        <rot x="0" y="0" z="1" angle="0" />
+                        <scale x="1" y="1" z="1" />
+                    </shape>
+                </shapes>
+                <pointLights>
+                    <light>
+                        <prototype>FirePointLight</prototype>
+                        <offset x="0.1" y="0.1" z="3.5" />
+                        <radius>4</radius>
+                    </light>
+                </pointLights>
+                <particleEmitters>
+                    <emitter>
+                        <rot x="0" y="0" z="1" angle="0" />
+                        <datablock>LiFEmitterNodeData</datablock>
+                        <emitter>Campfire</emitter>
+                        <offset x="0.1" y="0.1" z="3.5" />
+                        <rot x="0" y="0" z="1" angle="0" />             
+                    </emitter>
+                    <emitter>
+                        <datablock>LiFEmitterNodeData</datablock>
+                        <emitter>Campfire_smoke</emitter>
+                        <offset x="0.1" y="0.1" z="4" />
+                        <rot x="0" y="0" z="1" angle="0" />
+                    </emitter>
+                </particleEmitters>
+                <soundEmitters>
+                    <emitter>
+                        <profile>env_fire_medium</profile>
+                        <offset x="0.1" y="0.1" z="3.5" />
+                        <rot x="0" y="0" z="1" angle="0" />
+                    </emitter>
+                </soundEmitters>
+            </state>
+            <state type="Damaged">
+                <shapes>
+                    <shape>
+                        <shapeName>art/models/3d/construction/lightning/primitive_torch/primitive_torch.dts</shapeName>
+                        <offset x="0" y="0" z="0" />
+                        <rot x="0" y="0" z="1" angle="0" />
+                        <scale x="1" y="1" z="1" />
+                    </shape>
+                </shapes>
+            </state>
+            <state type="Incomplete">
+                <shapes>
+                    <shape>
+                        <shapeName>art/models/3d/construction/misc/site/site.dts</shapeName>
+                        <offset x="0" y="0" z="0" />
+                        <rot x="0" y="0" z="1" angle="0" />
+                        <scale x="1" y="1" z="1" />
+                    </shape>
+                </shapes>
+            </state>
+        </states>
+    </object>
+    <object id="1658" isUnflattenAllowed="1" rotationStep="1" defaultState="Complete" StreamingGroup="1" noRuins="1" xdt:Locator="Match(id)" xdt:Transform="Replace">
+        <!--name = Elite_Torch-->
+        <lockedCells>
+            <cell x="0" y="0" />
+        </lockedCells>
+        <states>
+            <state type="Working">
+                <shapes>
+                    <shape>
+                        <shapeName>art/models/3d/construction/lightning/elite_torch/elite_torch.dts</shapeName>
+                        <offset x="0" y="0" z="0" />
+                        <rot x="0" y="0" z="1" angle="0" />
+                        <scale x="1" y="1" z="1" />
+                    </shape>
+                </shapes>
+            </state>
+            <state type="Complete">
+                <shapes>
+                    <shape>
+                        <shapeName>art/models/3d/construction/lightning/elite_torch/elite_torch.dts</shapeName>
+                        <offset x="0" y="0" z="0" />
+                        <rot x="0" y="0" z="1" angle="0" />
+                        <scale x="1" y="1" z="1" />
+                    </shape>
+                </shapes>
+                <pointLights>
+                    <light>
+                        <prototype>FirePointLight</prototype>
+                        <offset x="0.1" y="0" z="4.2" />
+                        <radius>4</radius>
+                    </light>
+                </pointLights>
+                <particleEmitters>
+                    <emitter>
+                        <rot x="0" y="0" z="1" angle="0" />
+                        <datablock>LiFEmitterNodeData</datablock>
+                        <emitter>Campfire</emitter>
+                        <offset x="0.1" y="0" z="4.2" />
+                        <rot x="0" y="0" z="1" angle="0" />             
+                    </emitter>
+                    <emitter>
+                        <datablock>LiFEmitterNodeData</datablock>
+                        <emitter>Campfire_smoke</emitter>
+                        <offset x="0.1" y="0" z="4.7" />
+                        <rot x="0" y="0" z="1" angle="0" />
+                    </emitter>
+                </particleEmitters>
+                <soundEmitters>
+                    <emitter>
+                        <profile>env_fire_medium</profile>
+                        <offset x="0.1" y="0" z="4.2" />
+                        <rot x="0" y="0" z="1" angle="0" />
+                    </emitter>
+                </soundEmitters>
+            </state>
+            <state type="Damaged">
+                <shapes>
+                    <shape>
+                        <shapeName>art/models/3d/construction/lightning/elite_torch/elite_torch.dts</shapeName>
+                        <offset x="0" y="0" z="0" />
+                        <rot x="0" y="0" z="1" angle="0" />
+                        <scale x="1" y="1" z="1" />
+                    </shape>
+                </shapes>
+            </state>
+            <state type="Incomplete">
+                <shapes>
+                    <shape>
+                        <shapeName>art/models/3d/construction/misc/site/site.dts</shapeName>
+                        <offset x="0" y="0" z="0" />
+                        <rot x="0" y="0" z="1" angle="0" />
+                        <scale x="1" y="1" z="1" />
+                    </shape>
+                </shapes>
+            </state>
+        </states>
+    </object>
+    <object id="1659" isUnflattenAllowed="1" rotationStep="1" defaultState="Complete" StreamingGroup="1" noRuins="1" xdt:Locator="Match(id)" xdt:Transform="Replace">
+        <!--name = Primitive_Brazier-->
+        <lockedCells>
+            <cell x="0" y="0" />
+        </lockedCells>
+        <states>
+            <state type="Working">
+                <shapes>
+                    <shape>
+                        <shapeName>art/models/3d/construction/lightning/primitive_brazier/primitive_brazier.dts</shapeName>
+                        <offset x="0" y="0" z="0" />
+                        <rot x="0" y="0" z="1" angle="0" />
+                        <scale x="1" y="1" z="1" />
+                    </shape>
+                </shapes>
+            </state>
+            <state type="Complete">
+                <shapes>
+                    <shape>
+                        <shapeName>art/models/3d/construction/lightning/primitive_brazier/primitive_brazier.dts</shapeName>
+                        <offset x="0" y="0" z="0" />
+                        <rot x="0" y="0" z="1" angle="0" />
+                        <scale x="1" y="1" z="1" />
+                    </shape>
+                </shapes>
+                <pointLights>
+                    <light>
+                        <prototype>FirePointLight</prototype>
+                        <offset x="0.16" y="0" z="0.33" />
+                        <radius>4</radius>
+                    </light>
+                </pointLights>
+                <particleEmitters>
+                    <emitter>
+                        <rot x="0" y="0" z="1" angle="0" />
+                        <datablock>LiFEmitterNodeData</datablock>
+                        <emitter>Campfire</emitter>
+                        <offset x="0.16" y="0" z="-0.13" />
+                        <rot x="0" y="0" z="1" angle="0" />
+                    </emitter>
+                    <emitter>
+                        <datablock>LiFEmitterNodeData</datablock>
+                        <emitter>Campfire_smoke</emitter>
+                        <offset x="0.16" y="0" z="0.83" />
+                        <rot x="0" y="0" z="1" angle="0" />
+                    </emitter>
+                </particleEmitters>
+                <soundEmitters>
+                    <emitter>
+                        <profile>env_fire_medium</profile>
+                        <offset x="0.16" y="0" z="0.33" />
+                        <rot x="0" y="0" z="1" angle="0" />
+                    </emitter>
+                </soundEmitters>
+            </state>
+            <state type="Damaged">
+                <shapes>
+                    <shape>
+                        <shapeName>art/models/3d/construction/lightning/primitive_brazier/primitive_brazier.dts</shapeName>
+                        <offset x="0" y="0" z="0" />
+                        <rot x="0" y="0" z="1" angle="0" />
+                        <scale x="1" y="1" z="1" />
+                    </shape>
+                </shapes>
+            </state>
+            <state type="Incomplete">
+                <shapes>
+                    <shape>
+                        <shapeName>art/models/3d/construction/misc/site/site.dts</shapeName>
+                        <offset x="0" y="0" z="0" />
+                        <rot x="0" y="0" z="1" angle="0" />
+                        <scale x="1" y="1" z="1" />
+                    </shape>
+                </shapes>
+            </state>
+        </states>
+    </object>
+    <object id="1660" isUnflattenAllowed="1" rotationStep="1" defaultState="Complete" StreamingGroup="1" noRuins="1" xdt:Locator="Match(id)" xdt:Transform="Replace">
+        <!--name = Middle_Brazier-->
+        <lockedCells>
+            <cell x="0" y="0" />
+        </lockedCells>
+        <states>
+            <state type="Working">
+                <shapes>
+                    <shape>
+                        <shapeName>art/models/3d/construction/lightning/middle_brazier/middle_brazier.dts</shapeName>
+                        <offset x="0" y="0" z="0" />
+                        <rot x="0" y="0" z="1" angle="0" />
+                        <scale x="1" y="1" z="1" />
+                    </shape>
+                </shapes>
+            </state>
+            <state type="Complete">
+                <shapes>
+                    <shape>
+                        <shapeName>art/models/3d/construction/lightning/middle_brazier/middle_brazier.dts</shapeName>
+                        <offset x="0" y="0" z="0" />
+                        <rot x="0" y="0" z="1" angle="0" />
+                        <scale x="1" y="1" z="1" />
+                    </shape>
+                </shapes>
+                <pointLights>
+                    <light>
+                        <prototype>FirePointLight</prototype>
+                        <offset x="0.16" y="0" z="0.33" />
+                        <radius>4</radius>
+                    </light>
+                </pointLights>
+                <particleEmitters>
+                    <emitter>
+                        <rot x="0" y="0" z="1" angle="0" />
+                        <datablock>LiFEmitterNodeData</datablock>
+                        <emitter>Campfire</emitter>
+                        <offset x="0.16" y="0" z="0.33" />
+                        <rot x="0" y="0" z="1" angle="0" />             
+                    </emitter>
+                    <emitter>
+                        <datablock>LiFEmitterNodeData</datablock>
+                        <emitter>Campfire_smoke</emitter>
+                        <offset x="0.16" y="0" z="1.33" />
+                        <rot x="0" y="0" z="1" angle="0" />
+                    </emitter>
+                </particleEmitters>
+                <soundEmitters>
+                    <emitter>
+                        <profile>env_fire_medium</profile>
+                        <offset x="0.16" y="0" z="0.33" />
+                        <rot x="0" y="0" z="1" angle="0" />
+                    </emitter>
+                </soundEmitters>
+            </state>
+            <state type="Damaged">
+                <shapes>
+                    <shape>
+                        <shapeName>art/models/3d/construction/lightning/middle_brazier/middle_brazier.dts</shapeName>
+                        <offset x="0" y="0" z="0" />
+                        <rot x="0" y="0" z="1" angle="0" />
+                        <scale x="1" y="1" z="1" />
+                    </shape>
+                </shapes>
+            </state>
+            <state type="Incomplete">
+                <shapes>
+                    <shape>
+                        <shapeName>art/models/3d/construction/misc/site/site.dts</shapeName>
+                        <offset x="0" y="0" z="0" />
+                        <rot x="0" y="0" z="1" angle="0" />
+                        <scale x="1" y="1" z="1" />
+                    </shape>
+                </shapes>
+            </state>
+        </states>
+    </object>
+    <object id="1661" isUnflattenAllowed="1" rotationStep="1" defaultState="Complete" StreamingGroup="1" noRuins="1" xdt:Locator="Match(id)" xdt:Transform="Replace">
+        <!--name = Elite_Brazier-->
+        <lockedCells>
+            <cell x="0" y="0" />
+        </lockedCells>
+        <states>
+            <state type="Working">
+                <shapes>
+                    <shape>
+                        <shapeName>art/models/3d/construction/lightning/elite_brazier/elite_brazier.dts</shapeName>
+                        <offset x="0" y="0" z="0" />
+                        <rot x="0" y="0" z="1" angle="0" />
+                        <scale x="1" y="1" z="1" />
+                    </shape>
+                </shapes>
+            </state>
+            <state type="Complete">
+                <shapes>
+                    <shape>
+                        <shapeName>art/models/3d/construction/lightning/elite_brazier/elite_brazier.dts</shapeName>
+                        <offset x="0" y="0" z="0" />
+                        <rot x="0" y="0" z="1" angle="0" />
+                        <scale x="1" y="1" z="1" />
+                    </shape>
+                </shapes>
+                     <pointLights>
+                    <light>
+                        <prototype>Forge_Light</prototype>
+                        <offset x="0" y="0" z="1.2" />
+                        <radius>6</radius>
+                    </light>
+                    <light>
+                        <prototype>bonfire_Light</prototype>
+                        <offset x="0" y="0" z="1.2" />
+                        <radius>35</radius>
+                    </light>
+                </pointLights>
+                   <particleEmitters>
+                    <emitter>
+                        <datablock>LiFEmitterNodeData</datablock>
+                        <emitter>Watchfire</emitter>
+                        <offset x="0" y="0" z="1.2" />
+                        <rot x="0" y="0" z="1" angle="0" />
+                    </emitter>
+                    <emitter>
+                        <datablock>LiFEmitterNodeData</datablock>
+                        <emitter>conflagration_smoke_medium</emitter>
+                        <offset x="0" y="0" z="1.2" />
+                        <rot x="0" y="0" z="1" angle="0" />
+                    </emitter>
+                    <emitter>
+                        <datablock>LiFEmitterNodeData</datablock>
+                        <emitter>Watchfire_sparks</emitter>
+                        <offset x="0" y="0" z="1.2" />
+                        <rot x="0" y="0" z="1" angle="0" />
+                    </emitter>
+                </particleEmitters>
+                <soundEmitters>
+                    <emitter>
+                        <profile>env_fire_oven</profile>
+                        <offset x="0" y="0" z="1.2" />
+                        <rot x="0" y="0" z="1" angle="0" />
+                    </emitter>
+                </soundEmitters>
+            </state>
+            <state type="Damaged">
+                <shapes>
+                    <shape>
+                        <shapeName>art/models/3d/construction/lightning/elite_brazier/elite_brazier.dts</shapeName>
+                        <offset x="0" y="0" z="0" />
+                        <rot x="0" y="0" z="1" angle="0" />
+                        <scale x="1" y="1" z="1" />
+                    </shape>
+                </shapes>
+            </state>
+            <state type="Incomplete">
+                <shapes>
+                    <shape>
+                        <shapeName>art/models/3d/construction/misc/site/site.dts</shapeName>
+                        <offset x="0" y="0" z="0" />
+                        <rot x="0" y="0" z="1" angle="0" />
+                        <scale x="1" y="1" z="1" />
+                    </shape>
+                </shapes>
+            </state>
+        </states>
+    </object>
+    <object id="1692" isUnflattenAllowed="1" rotationStep="45" IsSideObject="1" defaultState="Complete" StreamingGroup="2" noRuins="1" xdt:Locator="Match(id)" xdt:Transform="Replace">
+    <!--name = Hexen Wall 3-->
+        <lockedCells>
+            <cell x="0" y="0" />
+        </lockedCells>
+        <states>
+            <state type="Complete">
+                <shapes>
+                    <shape>
+                        <shapeName>art/models/3d/environment/trees/oak/native_wall03.dts</shapeName>
+                        <offset x="0" y="0" z="0" />
+                        <rot x="0" y="0" z="1" angle="0" />
+                        <scale x="1" y="1" z="1" />
+                    </shape>
+                </shapes>
+            </state>
+            <state type="Incomplete">
+                <shapes>
+                    <shape>
+                        <shapeName>art/models/3d/construction/misc/site/site.dts</shapeName>
+                        <offset x="0" y="0" z="0" />
+                        <rot x="0" y="0" z="1" angle="0" />
+                        <scale x="1" y="1" z="1" />
+                    </shape>
+                </shapes>
+            </state>
+        </states>
+    </object>
+      <object id="3000" isUnflattenAllowed="1" rotationStep="1" defaultState="Complete" StreamingGroup="1" noRuins="1" xdt:Transform="Insert">
+    <!--name = Fährmann-->
+        <lockedCells>
+            <cell x="0" y="0" />
+        </lockedCells>
+        <states>
+            <state type="Complete">
+                <shapes>
+                    <shape>
+                        <shapeName>art/models/3d/construction/idols/idol_ferryman70.dts</shapeName>
+                        <offset x="0" y="0" z="0" />
+                        <rot x="0" y="0" z="1" angle="0" />
+                        <scale x="1" y="1" z="1" />
+                    </shape>
+                </shapes>
+                
+                <pointLights>
+                    <light>
+                        <prototype>Ferryman_Light01</prototype>
+                        <offset x="0.31538" y="-1.01554" z="5.37602" />
+                        <radius>15</radius>
+                    </light>
+                    <light>
+                        <prototype>Ferryman_Light02</prototype>
+                        <offset x="-2.62823" y="-2.24391" z="3.54628" />
+                        <radius>25</radius>
+                    </light>
+                </pointLights>
+                
+                <particleEmitters>
+                    <emitter>
+                        <datablock>LiFEmitterNodeData</datablock>
+                        <emitter>Halloween_Trophy_fire</emitter>
+                        <offset x="0.31538" y="-1.01554m" z="5.37602" />
+                        <rot x="0" y="0" z="1" angle="0" />
+                    </emitter>
+                    <emitter>
+                        <datablock>LiFEmitterNodeData</datablock>
+                        <emitter>SparksOfTorchEmitter</emitter>
+                        <offset x="0.31538" y="-1.01554m" z="5.37602" />
+                        <rot x="0" y="0" z="1" angle="0" />
+                    </emitter>
+                </particleEmitters>
+                
+            </state>
+        </states>
+    </object>
+    <object id="3001" isUnflattenAllowed="0" rotationStep="90" defaultState="Complete" StreamingGroup="3" xdt:Transform="Insert">
+        <!--name = Holzschuppen-->
+        <lockedCells>
+            <cell x="0" y="0" />
+            <cell x="1" y="0" />
+        </lockedCells>
+        <states>
+            <state type="Complete">
+                <shapes>
+                    <shape>
+                        <shapeName>yolauncher/modpack/mods/Khasandria/art/models/3d/construction/storage/woodshed/Woodshed.dts</shapeName>
+                        <offset x="0" y="0" z="0" />
+                        <rot x="0" y="0" z="1" angle="0" />
+                        <scale x="1" y="1" z="1" />
+                    </shape>
+                </shapes>
+            </state>
+            <state type="Damaged">
+                <shapes>
+                    <shape>
+                        <shapeName>yolauncher/modpack/mods/Khasandria/art/models/3d/construction/storage/woodshed/Woodshed_dmg.dts</shapeName>
+                        <offset x="0" y="0" z="0" />
+                        <rot x="0" y="0" z="1" angle="0" />
+                        <scale x="1" y="1" z="1" />
+                    </shape>
+                </shapes>
+                <particleEmitters>
+                    <emitter>
+                        <datablock>LiFEmitterNodeData</datablock>
+                        <emitter>Conflagration_fire_medium</emitter>
+                        <offset x="1" y="0" z="1.5571" />
+                        <rot x="0" y="0" z="1" angle="0" />
+                    </emitter>
+                    <emitter>
+                        <datablock>LiFEmitterNodeData</datablock>
+                        <emitter>Conflagration_smoke_medium</emitter>
+                        <offset x="1" y="0" z="2.1455" />
+                        <rot x="0" y="0" z="1" angle="0" />
+                    </emitter>
+                </particleEmitters>
+                <soundEmitters>
+                    <emitter>
+                        <profile>env_fire</profile>
+                        <offset x="1" y="0" z="2.1455" />
+                        <rot x="0" y="0" z="1" angle="0" />
+                    </emitter>
+                </soundEmitters>
+            </state>
+            <state type="Incomplete">
+                <shapes>
+                    <shape>
+                        <shapeName>yolauncher/modpack/mods/Khasandria/art/models/3d/construction/storage/woodshed/Woodshed_inc.dts</shapeName>
+                        <offset x="0" y="0" z="0" />
+                        <rot x="0" y="0" z="1" angle="0" />
+                        <scale x="1" y="1" z="1" />
+                    </shape>
+                </shapes>
+            </state>
+        </states>
+    </object>
+</object_types>

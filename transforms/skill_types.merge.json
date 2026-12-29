@@ -1,0 +1,96 @@
+[
+ {
+  "path": [
+   {
+    "name": "row",
+    "keyType": "child",
+    "keyName": "ID",
+    "keyValue": "61"
+   },
+   {
+    "name": "abilities",
+    "keyType": null,
+    "keyName": null,
+    "keyValue": null
+   },
+   {
+    "name": "ability",
+    "keyType": "attr",
+    "keyName": "id",
+    "keyValue": "96"
+   },
+   {
+    "name": "entities",
+    "keyType": null,
+    "keyName": null,
+    "keyValue": null
+   },
+   {
+    "name": "entity",
+    "keyType": "attr",
+    "keyName": "type",
+    "keyValue": "complex_obj"
+   },
+   {
+    "name": "ent_reqs",
+    "keyType": null,
+    "keyName": null,
+    "keyValue": null
+   },
+   {
+    "name": "ent_req",
+    "keyType": "attr",
+    "keyName": "type",
+    "keyValue": "not_object_type_id"
+   }
+  ],
+  "tokensToAdd": "2479"
+ },
+ {
+  "path": [
+   {
+    "name": "row",
+    "keyType": "child",
+    "keyName": "ID",
+    "keyValue": "62"
+   },
+   {
+    "name": "abilities",
+    "keyType": null,
+    "keyName": null,
+    "keyValue": null
+   },
+   {
+    "name": "ability",
+    "keyType": "attr",
+    "keyName": "id",
+    "keyValue": "354"
+   },
+   {
+    "name": "entities",
+    "keyType": null,
+    "keyName": null,
+    "keyValue": null
+   },
+   {
+    "name": "entity",
+    "keyType": "attr",
+    "keyName": "type",
+    "keyValue": "complex_obj"
+   },
+   {
+    "name": "ent_reqs",
+    "keyType": null,
+    "keyName": null,
+    "keyValue": null
+   },
+   {
+    "name": "ent_req",
+    "keyType": "attr",
+    "keyName": "type",
+    "keyValue": "object_type_id"
+   }
+  ],
+  "tokensToAdd": "2410"
+ }
+]
